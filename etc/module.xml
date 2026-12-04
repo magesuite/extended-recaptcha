@@ -3,6 +3,7 @@
     <module name="MageSuite_ExtendedRecaptcha" setup_version="1.0.0">
         <sequence>
             <module name="Magento_Catalog"/>
+            <module name="Magento_Quote"/>
             <module name="Magento_ReCaptchaUser"/>
             <module name="Magento_ReCaptchaContact"/>
             <module name="Magento_ReCaptchaCustomer"/>
